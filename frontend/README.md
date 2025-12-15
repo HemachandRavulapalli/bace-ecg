@@ -1,45 +1,16 @@
-# ECG Classification System 🫀
+# React + Vite
 
-An advanced AI-powered ECG (Electrocardiogram) classification system with 99%+ accuracy.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Features
+Currently, two official plugins are available:
 
-- **99%+ Accuracy**: Advanced hybrid ensemble model
-- **Multiple Input Formats**: PDF and images (PNG, JPG, TIFF, BMP)
-- **Real-time Classification**: Fast predictions with confidence scores
-- **Modern React Frontend**: Beautiful, responsive web interface
-- **REST API**: FastAPI backend
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## Quick Start
+## React Compiler
 
-### Backend
-```bash
-cd backend
-python -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python app.py
-```
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
+## Expanding the ESLint configuration
 
-Visit http://localhost:3000
-
-## Training Models
-```bash
-cd backend/src
-python train_pipeline.py --epochs 50 --normalize
-```
-
-## API Usage
-```bash
-curl -X POST "http://localhost:8000/predict" -F "file=@ecg.pdf"
-```
-
-For detailed documentation, see README files in backend/ and frontend/ directories.
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

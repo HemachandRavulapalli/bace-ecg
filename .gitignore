@@ -28,15 +28,15 @@ logs/
 *.csv
 
 # Models and artifacts
-models/
-saved_models/
+# models/
+saved_# models/
 artifacts/
 *.keras
 *.ckpt
 *.pkl
 # Allow committed inference models
-!backend/src/saved_models/
-!backend/src/saved_models/**
+!backend/src/saved_# models/
+!backend/src/saved_# models/**
 
 # IDEs and OS files
 .vscode/
@@ -54,10 +54,10 @@ data/processed/
 backend/data/raw/
 backend/data/processed/
 # keep other backend artifacts ignored except src models
-backend/saved_models/
+backend/saved_# models/
 backend/logs/
 logs/
-models/
+# models/
 *.npy
 *.npz
 *.h5

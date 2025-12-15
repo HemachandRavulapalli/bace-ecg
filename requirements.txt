@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+
+numpy
+scipy
+opencv-python-headless
+pymupdf
+scikit-learn
+wfdb
+matplotlib
+pandas
+pydantic
